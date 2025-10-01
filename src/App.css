@@ -1,0 +1,17 @@
+#root {
+ margin: 0px;
+ padding: 0px;
+}
+*{
+   margin: 0px;
+   padding: 0px;
+}
+
+.clock{
+   height: 100vh;
+   width: 100vh;
+   background-color: rgb(105, 196, 196);
+  text-align: center;
+   
+   
+}
